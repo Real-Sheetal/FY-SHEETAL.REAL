@@ -1,6 +1,7 @@
-#include <iostream>
+Name: Sheetal Real
+Class: SOC-11
+Roll No.: 58
+Enrollment No.: ADT26SOCB0980
 
-int main() {
-    std::cout << "Hello, World!" << std::endl;
-    return 0;
-}
+
+THIS REPO IS FOR ACADEMIC CODES W.R.T SYLLABUS
